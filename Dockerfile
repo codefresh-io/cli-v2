@@ -39,7 +39,7 @@ RUN make local DEV_MODE=false SEGMENT_WRITE_KEY=${SEGMENT_WRITE_KEY}
 
 
 ### Run
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS codefresh
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS codefresh
 WORKDIR /go/src/github.com/codefresh-io/cli-v2
 RUN apk -U add --no-cache git
 # copy ca-certs and user details
